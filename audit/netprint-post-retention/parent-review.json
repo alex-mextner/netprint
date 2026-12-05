@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "at": "2026-12-05T07:09:12.895612+00:00",
+  "authority": "Parent root exact approval after independent RDC2624552",
+  "scope": "Exactly one netprint source-only original worktree; original retained certifi inode remains outside deletion; zero Git registration/common scope",
+  "plan_sha256": "95b23308889d266771eac31f03b7ffb195c273610693162e8f22c8aacd30454e",
+  "remote_script_sha256": "51a69274ba6439252a066319564c2e644476bdfc5e2aa91bf140f90ead0b1de5",
+  "local_script_sha256": "655831139d023bfce1aa14aed2e0a236cd3ab3beabde706452e406f888860edf",
+  "verify_sha256": "7c6bb85c51fe3a18f9b4909476118a393ac360534a96e32bdfb4e0f45ba98c2d"
+}

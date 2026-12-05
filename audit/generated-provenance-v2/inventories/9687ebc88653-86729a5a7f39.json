@@ -1,0 +1,87 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/.venv/lib/python3.14/site-packages/_pytest/_io/__pycache__",
+  "relative": ".venv/lib/python3.14/site-packages/_pytest/_io/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8282819,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791561888222367165,
+    "ctime_ns": 1792082755721237276,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8283860,
+      "mode": 420,
+      "bytes": 2050,
+      "mtime_ns": 1791561888189508604,
+      "ctime_ns": 1792082755721031932,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "wcwidth.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8283859,
+      "mode": 420,
+      "bytes": 13857,
+      "mtime_ns": 1791561888122025926,
+      "ctime_ns": 1792082755720929094,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "terminalwriter.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8283857,
+      "mode": 420,
+      "bytes": 28093,
+      "mtime_ns": 1791561888222367165,
+      "ctime_ns": 1792082755718913245,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "pprint.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8283858,
+      "mode": 420,
+      "bytes": 8565,
+      "mtime_ns": 1791561888190913509,
+      "ctime_ns": 1792082755720718000,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "saferepr.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8283856,
+      "mode": 420,
+      "bytes": 406,
+      "mtime_ns": 1791561888119997232,
+      "ctime_ns": 1792082755716296742,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__init__.cpython-314.pyc"
+    }
+  ],
+  "errors": []
+}

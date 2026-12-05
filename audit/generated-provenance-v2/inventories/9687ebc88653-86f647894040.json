@@ -1,0 +1,48 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/tests/__pycache__",
+  "relative": "tests/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8286232,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791562065951438063,
+    "ctime_ns": 1792082759497956398,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8287280,
+      "mode": 436,
+      "bytes": 96286,
+      "mtime_ns": 1791561822586890168,
+      "ctime_ns": 1792082759485379615,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "test_netprint.cpython-314-pytest-8.4.2.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8287282,
+      "mode": 436,
+      "bytes": 100478,
+      "mtime_ns": 1791562065951438063,
+      "ctime_ns": 1792082759496345194,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "test_netprint.cpython-314-pytest-9.1.1.pyc"
+    }
+  ],
+  "errors": []
+}

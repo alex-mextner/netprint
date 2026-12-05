@@ -1,0 +1,100 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/.venv/lib/python3.14/site-packages/pip/_internal/operations/build/__pycache__",
+  "relative": ".venv/lib/python3.14/site-packages/pip/_internal/operations/build/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8285101,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791561872340041492,
+    "ctime_ns": 1792082757899674743,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8286008,
+      "mode": 436,
+      "bytes": 1913,
+      "mtime_ns": 1791561872339702657,
+      "ctime_ns": 1792082757897716480,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "wheel.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286007,
+      "mode": 436,
+      "bytes": 2170,
+      "mtime_ns": 1791561872339395242,
+      "ctime_ns": 1792082757897625267,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "metadata_editable.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286009,
+      "mode": 436,
+      "bytes": 2259,
+      "mtime_ns": 1791561872340041492,
+      "ctime_ns": 1792082757899285265,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "wheel_editable.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286006,
+      "mode": 436,
+      "bytes": 2116,
+      "mtime_ns": 1791561872339065292,
+      "ctime_ns": 1792082757897536471,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "metadata.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286005,
+      "mode": 436,
+      "bytes": 9248,
+      "mtime_ns": 1791561872338711207,
+      "ctime_ns": 1792082757897447467,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "build_tracker.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286004,
+      "mode": 436,
+      "bytes": 238,
+      "mtime_ns": 1791561872337624543,
+      "ctime_ns": 1792082757897343545,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__init__.cpython-314.pyc"
+    }
+  ],
+  "errors": []
+}
