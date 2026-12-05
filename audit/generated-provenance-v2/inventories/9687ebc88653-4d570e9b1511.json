@@ -1,0 +1,61 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/.venv/lib/python3.14/site-packages/pip/_vendor/certifi/__pycache__",
+  "relative": ".venv/lib/python3.14/site-packages/pip/_vendor/certifi/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8285227,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791561872438418388,
+    "ctime_ns": 1792082758055073153,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8286171,
+      "mode": 436,
+      "bytes": 2780,
+      "mtime_ns": 1791561872438418388,
+      "ctime_ns": 1792082758052103050,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "core.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286170,
+      "mode": 436,
+      "bytes": 695,
+      "mtime_ns": 1791561872438014761,
+      "ctime_ns": 1792082758050901741,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__main__.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8286169,
+      "mode": 436,
+      "bytes": 354,
+      "mtime_ns": 1791561872437829161,
+      "ctime_ns": 1792082758049685639,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__init__.cpython-314.pyc"
+    }
+  ],
+  "errors": []
+}
