@@ -1,0 +1,35 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/.venv/lib/python3.14/site-packages/pygments/filters/__pycache__",
+  "relative": ".venv/lib/python3.14/site-packages/pygments/filters/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8285815,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791561888142550076,
+    "ctime_ns": 1792082758863825306,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8286811,
+      "mode": 420,
+      "bytes": 38460,
+      "mtime_ns": 1791561888142550076,
+      "ctime_ns": 1792082758863093604,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__init__.cpython-314.pyc"
+    }
+  ],
+  "errors": []
+}

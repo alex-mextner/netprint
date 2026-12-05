@@ -1,0 +1,100 @@
+{
+  "source_id": "9687ebc88653",
+  "source_root": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+  "path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch/.venv/lib/python3.14/site-packages/pip/_internal/build_env/__pycache__",
+  "relative": ".venv/lib/python3.14/site-packages/pip/_internal/build_env/__pycache__",
+  "signature": {
+    "device": 2081,
+    "inode": 8285034,
+    "mode": 509,
+    "bytes": 4096,
+    "mtime_ns": 1791561872237776344,
+    "ctime_ns": 1792082757756987789,
+    "uid": 1000,
+    "gid": 1000,
+    "nlink": 2,
+    "kind": "directory"
+  },
+  "directories": [],
+  "files": [
+    {
+      "device": 2081,
+      "inode": 8285839,
+      "mode": 436,
+      "bytes": 7674,
+      "mtime_ns": 1791561872236939567,
+      "ctime_ns": 1792082757753954057,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "venv.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8285837,
+      "mode": 436,
+      "bytes": 14993,
+      "mtime_ns": 1791561872235582966,
+      "ctime_ns": 1792082757753757881,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "installer.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8285840,
+      "mode": 436,
+      "bytes": 8374,
+      "mtime_ns": 1791561872237776344,
+      "ctime_ns": 1792082757756459180,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "virtual.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8285836,
+      "mode": 436,
+      "bytes": 6070,
+      "mtime_ns": 1791561872233814537,
+      "ctime_ns": 1792082757753597123,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "base.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8285838,
+      "mode": 436,
+      "bytes": 2824,
+      "mtime_ns": 1791561872235977251,
+      "ctime_ns": 1792082757753854302,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "noop.cpython-314.pyc"
+    },
+    {
+      "device": 2081,
+      "inode": 8285835,
+      "mode": 436,
+      "bytes": 890,
+      "mtime_ns": 1791561872233020996,
+      "ctime_ns": 1792082757752045047,
+      "uid": 1000,
+      "gid": 1000,
+      "nlink": 1,
+      "kind": "file",
+      "relative": "__init__.cpython-314.pyc"
+    }
+  ],
+  "errors": []
+}
