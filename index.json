@@ -1,0 +1,18 @@
+{
+  "project": "netprint",
+  "kind": "archival-snapshots-not-shipped-or-merged",
+  "sources": [
+    {
+      "source_id": "9687ebc88653",
+      "original_path": "/mnt/wd500/home-offload/Documents/Codex/2026-10-09/task-6/netprint-launch",
+      "original_branch": null,
+      "head": null,
+      "metadata_unavailable_at_discovery": true,
+      "files": 2684,
+      "opaque_files": 1,
+      "pruned_generated_candidates": 82,
+      "manifest": "sources/9687ebc88653/manifest.json"
+    }
+  ],
+  "required_source_refs": {}
+}
